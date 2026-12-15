@@ -1,0 +1,112 @@
+/* ==========================================================
+   proyecto-jm · animaciones.css
+   Entrada animada (unos 3,2 s), en grises: aparecen los 21
+   locales, crece una zona desde cada uno y sale el título.
+   ========================================================== */
+
+/* Oculta salvo que config.js la active */
+#entrada { display: none; }
+
+html[data-entrada="si"] #entrada {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  gap: 32px;
+  padding: 24px;
+  overflow: hidden;
+  background: #F4F5F6;
+  color: #1A1A1A;
+  cursor: pointer;
+  animation: j-out .5s ease-in 2.7s forwards;
+}
+
+#entrada svg {
+  width: min(560px, 80vw);
+  height: auto;
+  max-height: 65vh;
+}
+
+.entrada-textos { max-width: 440px; }
+
+.entrada-ante {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: .04em;
+  color: #5F6368;
+}
+
+.entrada-titulo {
+  margin: 10px 0 0;
+  font-size: min(40px, 8vw);   /* cada línea del título entra entera en el celular */
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.entrada-titulo span { display: block; }
+
+#saltar {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  min-height: 44px;
+  padding: 8px 14px;
+  font: inherit;
+  font-size: 13px;
+  color: #5F6368;
+  background: #FFFFFF;
+  border: 1px solid #E1E4E8;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#saltar:focus-visible { outline-color: #3F4448; }
+
+.j-contorno {
+  fill: none;
+  stroke: #1A1A1A;
+  stroke-width: 3;
+}
+
+.j-d {
+  fill: #1A1A1A;
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: j-pop .25s ease-out forwards;
+}
+
+.j-z {
+  fill: #5F6368;
+  fill-opacity: .16;
+  stroke: #F4F5F6;
+  stroke-width: 3;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(0);
+  animation: j-grow .9s ease-out forwards;
+}
+
+.j-t1 { opacity: 0; animation: j-up .4s ease-out 1.5s forwards; }
+.j-t2 { opacity: 0; animation: j-up .4s ease-out 1.75s forwards; }
+
+@keyframes j-pop { from { opacity: 0; transform: scale(0); } to { opacity: 1; transform: scale(1); } }
+@keyframes j-grow { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes j-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes j-out { to { opacity: 0; visibility: hidden; } }
+
+/* Movimiento reducido: todo quieto y solo un fundido breve.
+   El !important vence a los retrasos escritos en cada círculo. */
+@media (prefers-reduced-motion: reduce) {
+  .j-d, .j-z, .j-t1, .j-t2 {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+  html[data-entrada="si"] #entrada { animation: j-out .3s .3s forwards; }
+}

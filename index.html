@@ -4,98 +4,172 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jesús María · Elecciones municipales 2026</title>
-  <meta name="description" content="Mapas y gráficos de los resultados de las elecciones municipales 2026 en Jesús María, Lima.">
+  <meta name="description" content="Mapas por zona de local de votación: resultados distritales y provinciales, con datos de la ONPE.">
   <meta name="robots" content="noindex, nofollow">
 
-  <!-- Favicon (opcional): descomenta cuando subas assets/img/favicon.png
-  <link rel="icon" href="assets/img/favicon.png"> -->
+  <!-- Vista previa al compartir el enlace (necesita direcciones completas) -->
+  <meta property="og:title" content="Jesús María · Elecciones municipales 2026">
+  <meta property="og:description" content="Mapas por zona de local de votación: resultados distritales y provinciales, con datos de la ONPE.">
+  <meta property="og:image" content="https://d-huaman.github.io/proyecto-jm/assets/img/og-imagen.png">
+  <meta property="og:url" content="https://d-huaman.github.io/proyecto-jm/">
+  <meta property="og:type" content="website">
 
-  <!-- Tipografías: IBM Plex Sans (texto) e IBM Plex Mono (etiquetas) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="animaciones.css">
+  <script src="config.js"></script>
+  <script src="animaciones.js" defer></script>
 </head>
 <body>
 
+  <!-- Entrada animada: solo se ve si config.js la activa (INTRO) -->
+  <div id="entrada">
+    <svg viewBox="170 190 930 1010" aria-hidden="true">
+      <defs><clipPath id="jm-clip"><polygon points="765,235 960,210 980,215 1035,207 1018,315 1080,725 1005,740 900,757 895,835 835,843 748,838 640,950 520,1178 190,962 410,690 560,500 720,300"></polygon></clipPath></defs>
+      <g clip-path="url(#jm-clip)">
+        <circle class="j-z" cx="712" cy="698" r="42" style="animation-delay:0.55s"></circle>
+        <circle class="j-z" cx="816" cy="250" r="62" style="animation-delay:0.59s"></circle>
+        <circle class="j-z" cx="517" cy="825" r="57" style="animation-delay:0.62s"></circle>
+        <circle class="j-z" cx="532" cy="644" r="33" style="animation-delay:0.66s"></circle>
+        <circle class="j-z" cx="734" cy="384" r="51" style="animation-delay:0.69s"></circle>
+        <circle class="j-z" cx="426" cy="794" r="28" style="animation-delay:0.73s"></circle>
+        <circle class="j-z" cx="763" cy="637" r="111" style="animation-delay:0.76s"></circle>
+        <circle class="j-z" cx="832" cy="726" r="63" style="animation-delay:0.80s"></circle>
+        <circle class="j-z" cx="848" cy="485" r="40" style="animation-delay:0.83s"></circle>
+        <circle class="j-z" cx="337" cy="947" r="62" style="animation-delay:0.87s"></circle>
+        <circle class="j-z" cx="922" cy="574" r="67" style="animation-delay:0.90s"></circle>
+        <circle class="j-z" cx="878" cy="271" r="69" style="animation-delay:0.94s"></circle>
+        <circle class="j-z" cx="1010" cy="272" r="55" style="animation-delay:0.97s"></circle>
+        <circle class="j-z" cx="342" cy="780" r="36" style="animation-delay:1.01s"></circle>
+        <circle class="j-z" cx="970" cy="553" r="59" style="animation-delay:1.04s"></circle>
+        <circle class="j-z" cx="676" cy="361" r="36" style="animation-delay:1.08s"></circle>
+        <circle class="j-z" cx="411" cy="1031" r="67" style="animation-delay:1.11s"></circle>
+        <circle class="j-z" cx="975" cy="452" r="42" style="animation-delay:1.15s"></circle>
+        <circle class="j-z" cx="885" cy="419" r="44" style="animation-delay:1.18s"></circle>
+        <circle class="j-z" cx="577" cy="860" r="68" style="animation-delay:1.22s"></circle>
+        <circle class="j-z" cx="840" cy="573" r="46" style="animation-delay:1.25s"></circle>
+      </g>
+      <polygon class="j-contorno" points="765,235 960,210 980,215 1035,207 1018,315 1080,725 1005,740 900,757 895,835 835,843 748,838 640,950 520,1178 190,962 410,690 560,500 720,300"></polygon>
+      <circle class="j-d" cx="712" cy="698" r="7.1" style="animation-delay:0.10s"></circle>
+      <circle class="j-d" cx="816" cy="250" r="8.6" style="animation-delay:0.12s"></circle>
+      <circle class="j-d" cx="517" cy="825" r="8.2" style="animation-delay:0.14s"></circle>
+      <circle class="j-d" cx="532" cy="644" r="6.5" style="animation-delay:0.16s"></circle>
+      <circle class="j-d" cx="734" cy="384" r="7.8" style="animation-delay:0.18s"></circle>
+      <circle class="j-d" cx="426" cy="794" r="6.1" style="animation-delay:0.20s"></circle>
+      <circle class="j-d" cx="763" cy="637" r="12.3" style="animation-delay:0.22s"></circle>
+      <circle class="j-d" cx="832" cy="726" r="8.7" style="animation-delay:0.24s"></circle>
+      <circle class="j-d" cx="848" cy="485" r="7.0" style="animation-delay:0.26s"></circle>
+      <circle class="j-d" cx="337" cy="947" r="8.6" style="animation-delay:0.28s"></circle>
+      <circle class="j-d" cx="922" cy="574" r="9.0" style="animation-delay:0.30s"></circle>
+      <circle class="j-d" cx="878" cy="271" r="9.2" style="animation-delay:0.32s"></circle>
+      <circle class="j-d" cx="1010" cy="272" r="8.1" style="animation-delay:0.34s"></circle>
+      <circle class="j-d" cx="342" cy="780" r="6.7" style="animation-delay:0.36s"></circle>
+      <circle class="j-d" cx="970" cy="553" r="8.4" style="animation-delay:0.38s"></circle>
+      <circle class="j-d" cx="676" cy="361" r="6.7" style="animation-delay:0.40s"></circle>
+      <circle class="j-d" cx="411" cy="1031" r="9.0" style="animation-delay:0.42s"></circle>
+      <circle class="j-d" cx="975" cy="452" r="7.1" style="animation-delay:0.44s"></circle>
+      <circle class="j-d" cx="885" cy="419" r="7.3" style="animation-delay:0.46s"></circle>
+      <circle class="j-d" cx="577" cy="860" r="9.1" style="animation-delay:0.48s"></circle>
+      <circle class="j-d" cx="840" cy="573" r="7.4" style="animation-delay:0.50s"></circle>
+    </svg>
+    <div class="entrada-textos">
+      <p class="entrada-ante j-t1">ELECCIONES MUNICIPALES 2026</p>
+      <p class="entrada-titulo j-t2"><span>Jesús María</span> <span>Locales de votación</span></p>
+    </div>
+    <button type="button" id="saltar">Saltar</button>
+  </div>
+
   <header class="cabecera">
-    <h1>Jesús María · Elecciones municipales 2026</h1>
+    <div class="contenedor">
+      <span class="mono">ELECCIONES MUNICIPALES 2026 · JESÚS MARÍA</span>
+      <button type="button" class="boton solo-js" id="boton-tema">Tema oscuro</button>
+    </div>
   </header>
 
   <main>
 
-    <!-- MAPAS: en computadora van lado a lado (distrital a la izquierda); en celular, uno debajo del otro -->
-    <section class="seccion" aria-labelledby="t-mapas">
-      <h2 id="t-mapas">Mapas</h2>
-      <div class="rejilla">
+    <section class="contenedor titular">
+      <h1>¿Qué organización ganó en cada local de votación de Jesús María?</h1>
+      <p>En la elección distrital, Somos Perú ganó en 17 de los 21 locales de votación; Avanza País y Renovación Popular, en 2 cada uno. En la provincial, el distrito se repartió entre Avanza País (11 locales) y Renovación Popular (10). En 18 de los 21 locales el ganador fue distinto en cada elección.</p>
+    </section>
 
-        <figure class="tarjeta">
-          <a class="ampliar" href="assets/img/mapa-distrital.png">
-            <img src="assets/img/mapa-distrital.png" width="1860" height="1320" loading="lazy"
-                 alt="Mapa de Jesús María con la organización ganadora por zona de local de votación, elección distrital">
-          </a>
-          <figcaption>Mapa distrital</figcaption>
-        </figure>
+    <div class="contenedor fila" id="fila">
 
-        <figure class="tarjeta">
-          <a class="ampliar" href="assets/img/mapa-provincial.png">
-            <img src="assets/img/mapa-provincial.png" width="1860" height="1320" loading="lazy"
-                 alt="Mapa de Jesús María con la organización ganadora por zona de local de votación, elección provincial">
-          </a>
-          <figcaption>Mapa provincial</figcaption>
-        </figure>
+      <!-- FIGURA: cada panel es una pestaña. Sin JavaScript se ven los tres. -->
+      <div class="figura" id="figura" data-fondo="claro">
 
+        <div class="panel" id="panel-distrital" role="tabpanel" aria-labelledby="pestana-distrital">
+          <figure>
+            <a class="enlace-imagen" href="assets/img/mapa-distrital-claro.png" target="_blank" rel="noopener">
+              <img src="assets/img/mapa-distrital-claro.png" data-base="assets/img/mapa-distrital" width="1860" height="1320"
+                   alt="Mapa de Jesús María con la organización ganadora de la elección distrital en la zona de cada local de votación.">
+            </a>
+            <video src="assets/video/animacion-distrital.mp4" poster="assets/img/animacion-distrital-poster.png"
+                   width="666" height="774" controls muted playsinline preload="metadata"
+                   aria-label="Animación de cómo crecen las zonas desde cada local de votación."></video>
+            <figcaption class="leyenda">Elección distrital</figcaption>
+          </figure>
+        </div>
+
+        <div class="panel" id="panel-provincial" role="tabpanel" aria-labelledby="pestana-provincial">
+          <figure>
+            <a class="enlace-imagen" href="assets/img/mapa-provincial-claro.png" target="_blank" rel="noopener">
+              <img src="assets/img/mapa-provincial-claro.png" data-base="assets/img/mapa-provincial" width="1860" height="1320" loading="lazy"
+                   alt="Mapa de Jesús María con la organización ganadora de la elección provincial en la zona de cada local de votación.">
+            </a>
+            <video src="assets/video/animacion-provincial.mp4" poster="assets/img/animacion-provincial-poster.png"
+                   width="666" height="774" controls muted playsinline preload="metadata"
+                   aria-label="Animación de cómo crecen las zonas desde cada local de votación."></video>
+            <figcaption class="leyenda">Elección provincial</figcaption>
+          </figure>
+        </div>
+
+        <div class="panel" id="panel-grafico" role="tabpanel" aria-labelledby="pestana-grafico">
+          <figure>
+            <a class="enlace-imagen" href="assets/img/grafico-margen-local-claro.png" target="_blank" rel="noopener">
+              <img src="assets/img/grafico-margen-local-claro.png" data-base="assets/img/grafico-margen-local" width="2010" height="1770" loading="lazy"
+                   alt="Gráfico con el margen de victoria de cada uno de los 21 locales en la elección provincial y en la distrital.">
+            </a>
+            <figcaption class="leyenda">Margen por local</figcaption>
+          </figure>
+        </div>
+
+        <button type="button" class="boton solo-js" id="ampliar">Ampliar</button>
       </div>
-    </section>
 
-    <!-- GRÁFICO -->
-    <section class="seccion" aria-labelledby="t-grafico">
-      <h2 id="t-grafico">Gráfico</h2>
-      <figure class="tarjeta tarjeta-central">
-        <a class="ampliar" href="assets/img/grafico-margen-local.png">
-          <img src="assets/img/grafico-margen-local.png" width="2010" height="1770" loading="lazy"
-               alt="Gráfico del margen del ganador en cada local de votación de Jesús María">
-        </a>
-        <figcaption>Margen por local</figcaption>
-      </figure>
-    </section>
+      <aside class="lateral">
+        <div class="pestanas solo-js" role="tablist" aria-label="Figura">
+          <button type="button" role="tab" id="pestana-distrital" aria-controls="panel-distrital" aria-selected="true" data-figura="distrital">Distrital</button>
+          <button type="button" role="tab" id="pestana-provincial" aria-controls="panel-provincial" aria-selected="false" tabindex="-1" data-figura="provincial">Provincial</button>
+          <button type="button" role="tab" id="pestana-grafico" aria-controls="panel-grafico" aria-selected="false" tabindex="-1" data-figura="grafico">Gráfico</button>
+        </div>
 
-    <!-- ANIMACIONES (bloque oculto). Para activarlo: sube los videos a assets/video/ y borra
-         las dos líneas marcadas "ocultar" (la de abajo y la que dice "fin de ocultar"). -->
-    <!-- ocultar
-    <section class="seccion" aria-labelledby="t-animaciones">
-      <h2 id="t-animaciones">Animaciones</h2>
-      <div class="rejilla">
+        <div class="ver-como solo-js" id="ver-como" role="group" aria-labelledby="ver-como-rotulo">
+          <span id="ver-como-rotulo">Ver como:</span>
+          <button type="button" class="boton" aria-pressed="true" data-vista="mapa">Mapa final</button>
+          <button type="button" class="boton" aria-pressed="false" data-vista="anim">Animación</button>
+        </div>
 
-        <figure class="tarjeta">
-          <video src="assets/video/animacion-distrital.mp4" muted loop playsinline autoplay
-                 width="1280" height="720" aria-label="Animación del crecimiento del mapa distrital"></video>
-          <figcaption>Crecimiento del mapa distrital</figcaption>
-        </figure>
+        <p class="aclaracion">Las zonas son una aproximación según el local de votación, no la residencia real de los electores.</p>
 
-        <figure class="tarjeta">
-          <video src="assets/video/animacion-provincial.mp4" muted loop playsinline autoplay
-                 width="1280" height="720" aria-label="Animación del crecimiento del mapa provincial"></video>
-          <figcaption>Crecimiento del mapa provincial</figcaption>
-        </figure>
+        <p class="lectura" data-lectura="mapa">Cada punto es un local de votación y su tamaño indica cuántos electores tiene. El color muestra la organización que ganó en ese local; la intensidad, el margen: más intenso, más diferencia entre el primero y el segundo.</p>
+        <p class="lectura" data-lectura="grafico">Cada fila es un local, con el mismo número que en los mapas. El círculo es la elección provincial y el cuadrado, la distrital. El color indica quién ganó y la posición, el margen de victoria en puntos.</p>
+        <p class="lectura" data-lectura="anim">Muestra cómo se forman las zonas: crecen desde cada local, más rápido cuanto más electores tiene.</p>
 
-      </div>
-    </section>
-    fin de ocultar -->
+        <p class="mono">FUENTE: ONPE</p>
+      </aside>
+
+    </div>
 
   </main>
 
   <footer class="pie">
-    <p>Proyecto personal · Fuente de datos: ONPE</p>
+    <p class="contenedor">Elaborado por Wajapen · Datos públicos de la ONPE</p>
   </footer>
 
-  <!-- Visor para ampliar imágenes (lo controla script.js) -->
-  <dialog id="visor" aria-label="Imagen ampliada">
-    <button type="button" class="cerrar" aria-label="Cerrar">✕</button>
-    <img src="" alt="">
-  </dialog>
-
+  <script src="script.js"></script>
 </body>
 </html>

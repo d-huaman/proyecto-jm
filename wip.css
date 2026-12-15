@@ -1,0 +1,22 @@
+/* ==========================================================
+   proyecto-jm · wip.css
+   Pantalla "en actualización" (solo con MODO "wip").
+   ========================================================== */
+html[data-modo="wip"],
+html[data-modo="wip"] body { background: #E9ECEF; }
+
+html.wip-activo body > :not(#wip) { display: none !important; }
+
+#wip {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #E9ECEF;
+  color: #1A1A1A;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 18px;
+  text-align: center;
+}
