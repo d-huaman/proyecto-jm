@@ -52,6 +52,6 @@ const CONFIG = {
 
   // Modo WIP: sus archivos se cargan solo cuando hace falta.
   if (modo === 'wip') {
-    document.write('<link rel="stylesheet" href="wip.css"><script src="wip.js"><\/script>');
+    document.write('<link rel="stylesheet" href="wip.css?v=2"><script src="wip.js?v=2"><\/script>');
   }
 })();
